@@ -33,6 +33,12 @@ async function run() {
       .db("Tourist_SportsDB")
       .collection("Countries");
 
+    app.get("/Tourist_Sports", async (req, res) => {
+      const query = Tourist_Sport_Collection.find();
+      const result = await query.toArray();
+      res.send(result);
+    });
+
   } finally {
   }
 }
