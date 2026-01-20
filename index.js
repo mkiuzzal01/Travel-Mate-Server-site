@@ -22,3 +22,18 @@ const client = new MongoClient(uri, {
 });
 
 async function run() {
+  try {
+    // Connect the client to the server	(optional starting in v4.7)
+    // await client.connect();
+    const Tourist_Sport_Collection = client
+      .db("Tourist_SportsDB")
+      .collection("All_Spots");
+    const UserCollection = client.db("Tourist_SportsDB").collection("Users");
+    const CountriesCollection = client
+      .db("Tourist_SportsDB")
+      .collection("Countries");
+
+  } finally {
+  }
+}
+run().catch(console.dir);
