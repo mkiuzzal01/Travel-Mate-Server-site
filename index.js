@@ -39,6 +39,23 @@ async function run() {
       res.send(result);
     });
 
+    app.get("/Our-client", async (req, res) => {
+      try {
+        const pipeline = [
+          {
+            $match: {
+              userEmail: { $ne: null, $exists: true }
+            }
+          },
+          {
+            $group: {
+              _id: "$userEmail",
+              userEmail: { $first: "$userEmail" },
+              userName: { $first: "$userName" }
+            }
+          },
+          {
+
   } finally {
   }
 }
