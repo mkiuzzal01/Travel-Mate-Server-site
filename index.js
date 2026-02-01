@@ -55,6 +55,21 @@ async function run() {
             }
           },
           {
+            $sort: { userEmail: 1 }
+          },
+          {
+            $project: {
+              _id: 0,
+              userEmail: 1,
+              userName: 1
+            }
+          }
+        ];
+    
+        const cursor = Tourist_Sport_Collection.aggregate(pipeline);
+        const result = await cursor.toArray();
+        res.send(result);
+      } catch (error) {
 
   } finally {
   }
