@@ -70,6 +70,13 @@ async function run() {
         const result = await cursor.toArray();
         res.send(result);
       } catch (error) {
+        console.error("Error fetching client data:", error);
+        res.status(500).send("Internal Server Error");
+      }
+    });
+    
+    
+    
 
   } finally {
   }
