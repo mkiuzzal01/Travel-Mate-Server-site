@@ -78,6 +78,12 @@ async function run() {
     
     
 
+    app.get("/Countries", async (req, res) => {
+      const query = CountriesCollection.find();
+      const result = await query.toArray();
+      res.send(result);
+    });
+
   } finally {
   }
 }
