@@ -93,6 +93,16 @@ async function run() {
       res.send(minData);
     });
 
+    app.get("/maxCost", async (req, res) => {
+      const query = Tourist_Sport_Collection.find();
+      const result = await query.toArray();
+      const minData = result.sort(function (a, b) {
+        return parseInt(a.average_cost) - parseInt(b.average_cost);
+      });
+      minData.reverse();
+      res.send(minData);
+    });
+
   } finally {
   }
 }
