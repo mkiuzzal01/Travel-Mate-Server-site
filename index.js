@@ -110,6 +110,14 @@ async function run() {
       res.send(result);
     });
 
+    app.get("/My_List/:email", async (req, res) => {
+      const email = req.params.email;
+      const query = { userEmail: email };
+      const result = await Tourist_Sport_Collection.find(query).toArray();
+      console.log(result);
+      res.send(result);
+    });
+
   } finally {
   }
 }
