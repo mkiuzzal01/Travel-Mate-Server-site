@@ -118,6 +118,12 @@ async function run() {
       res.send(result);
     });
 
+    app.post("/Tourist_Sports", async (req, res) => {
+      const Sports = req.body;
+      const result = await Tourist_Sport_Collection.insertOne(Sports);
+      res.send(result);
+    });
+
   } finally {
   }
 }
