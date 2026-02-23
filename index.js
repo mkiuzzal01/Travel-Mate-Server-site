@@ -103,6 +103,13 @@ async function run() {
       res.send(minData);
     });
 
+    app.get("/Tourist_Sports/:id", async (req, res) => {
+      const id = req.params.id;
+      const query = { _id: new ObjectId(id) };
+      const result = await Tourist_Sport_Collection.findOne(query);
+      res.send(result);
+    });
+
   } finally {
   }
 }
