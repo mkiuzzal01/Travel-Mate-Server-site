@@ -124,6 +124,12 @@ async function run() {
       res.send(result);
     });
 
+    app.post("/Users", async (req, res) => {
+      const User = req.body;
+      const result = await UserCollection.insertOne(User);
+      res.send(result);
+    });
+
   } finally {
   }
 }
