@@ -150,6 +150,13 @@ async function run() {
           userName: updated.userName,
         },
       };
+      const result = await Tourist_Sport_Collection.updateOne(
+        filter,
+        sport,
+        option
+      );
+      res.send(result);
+    });
 
   } finally {
   }
