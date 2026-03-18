@@ -130,6 +130,27 @@ async function run() {
       res.send(result);
     });
 
+    app.put("/Tourist_Sports/:id", async (req, res) => {
+      const id = req.params.id;
+      const filter = { _id: new ObjectId(id) };
+      const option = { upsert: true };
+      const updated = req.body;
+      const sport = {
+        $set: {
+          sport_name: updated.sport_name,
+          country_Name: updated.country_Name,
+          location: updated.location,
+          description: updated.description,
+          average_cost: updated.average_cost,
+          travel_time: updated.travel_time,
+          total_visitor: updated.total_visitor,
+          photo: updated.photo,
+          seasonal: updated.seasonal,
+          userEmail: updated.userEmail,
+          userName: updated.userName,
+        },
+      };
+
   } finally {
   }
 }
