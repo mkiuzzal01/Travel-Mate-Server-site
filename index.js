@@ -158,6 +158,13 @@ async function run() {
       res.send(result);
     });
 
+    app.delete("/Tourist_Sports/:id", async (req, res) => {
+      const id = req.params.id;
+      const query = { _id: new ObjectId(id) };
+      const result = await Tourist_Sport_Collection.deleteOne(query);
+      res.send(result);
+    });
+
   } finally {
   }
 }
