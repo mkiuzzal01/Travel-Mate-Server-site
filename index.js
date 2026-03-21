@@ -181,3 +181,6 @@ app.get("/", async (req, res) => {
   res.send("Travel-Mate Server is Running");
 });
 
+app.listen(port, () => {
+  console.log(`Travel-Mate server is running on: ${port}`);
+});
