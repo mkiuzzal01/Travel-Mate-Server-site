@@ -4,3 +4,7 @@
 Designed for Tourist Enthusiasts: This website caters to lovers of tourism.
 
 Enhanced User Experience: Incorporates captivating animations to enrich user interaction.
+
+Comprehensive Tourist Information: Facilitates easy discovery and provides detailed information about tourist destinations before visits.
+
+High-Security Standards: Ensures robust security measures for all users.
