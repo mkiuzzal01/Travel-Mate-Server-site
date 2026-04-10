@@ -15,3 +15,6 @@ Leading Edge: Positioned as a pioneering platform among tourism websites.
 1. Place Sharing: Users can share their favorite domestic and international destinations for other
    visitors to explore.
    
+2. Editable Content: Users can update or delete their shared places as desired.
+   
+3. Contact Us: Users can submit queries and provide instructions via the Contact Us page.
