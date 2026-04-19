@@ -23,3 +23,5 @@ Leading Edge: Positioned as a pioneering platform among tourism websites.
 => Front-end: HTML, CSS, Tailwind, JavaScript, React js
 
 => Backend: Node js, Express js
+
+=> Database: MongoDB
