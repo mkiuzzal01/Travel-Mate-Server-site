@@ -25,3 +25,6 @@ Leading Edge: Positioned as a pioneering platform among tourism websites.
 => Backend: Node js, Express js
 
 => Database: MongoDB
+
+=>Authentication: Firebase, jwt
+
