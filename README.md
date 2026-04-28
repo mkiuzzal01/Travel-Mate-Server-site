@@ -28,3 +28,5 @@ Leading Edge: Positioned as a pioneering platform among tourism websites.
 
 =>Authentication: Firebase, jwt
 
+## Follow the instructions if running this project on a local machine:
+=> npm install
